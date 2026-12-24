@@ -1,0 +1,27 @@
+{
+  "name": "aleph-portfolio-passkeys",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "node build.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/heua-creater/my-portfolio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/heua-creater/my-portfolio/issues"
+  },
+  "homepage": "https://github.com/heua-creater/my-portfolio#readme",
+  "dependencies": {
+    "@simplewebauthn/browser": "13.3.0",
+    "@simplewebauthn/server": "13.3.3",
+    "esbuild": "0.28.2"
+  }
+}

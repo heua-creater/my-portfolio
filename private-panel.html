@@ -1,0 +1,24 @@
+<section id="private" aria-labelledby="private-title" style="border-top:1px solid var(--border)">
+  <h2 id="private-title">비공개 실습 공간</h2>
+  <p class="section-desc">패스키로 로그인하면 내 계정의 가상 실습 자료를 볼 수 있어요.</p>
+  <div class="card">
+    <form id="passkey-register">
+      <label id="passkey-label-field">가상 계정 별명 <input name="label" maxlength="32" placeholder="예: 실습 A" style="font:inherit"></label>
+      <label>패스키 이름 <input name="keyName" required maxlength="40" placeholder="예: 내 노트북" style="font:inherit"></label>
+      <button class="btn" id="passkey-register-button">첫 패스키 등록</button>
+    </form>
+    <div class="actions">
+      <button class="btn primary" id="passkey-login" type="button">패스키 로그인</button>
+      <button class="btn" id="passkey-logout" type="button" hidden>로그아웃</button>
+    </div>
+    <p id="passkey-status" role="status" aria-live="polite"></p>
+    <div id="passkey-account" hidden>
+      <h3 id="passkey-account-title"></h3>
+      <h3>등록한 패스키</h3>
+      <ul id="passkey-list"></ul>
+      <small>마지막 패스키는 삭제할 수 없어요. 모두 분실하면 이 실습 계정에 다시 로그인할 수 없어요.</small>
+      <h3 style="margin-top:20px">내 비공개 자료</h3>
+      <ul id="passkey-notes"></ul>
+    </div>
+  </div>
+</section>
